@@ -1,5 +1,9 @@
 🎉 2026.12: <a href='/publications/unipose9d'>UniPose9D</a> has been accepted to <i>ICLR 2027</i>! <a href='https://arxiv.org/pdf/2607.09985'>[Paper]</a> <a href='https://github.com/qq456cvb/UniPose9D'>[Code]</a> <a href='/projects/unipose9d'>[Project Page]</a> <a href='https://huggingface.co/spaces/qq456cvb/UniPose9D'>[Demo]</a>
 
+🎉 2026.12: <a href='/publications/sceneteract'>SceneTeract</a> has been accepted to <i>3DV 2027</i>! <a href='https://arxiv.org/pdf/2603.29798'>[Paper]</a> <a href='https://github.com/leopoldmaillard/sceneteract'>[Code]</a> <a href='https://sceneteract.github.io/'>[Project Page]</a>
+
+🎉 2026.06: <a href='/publications/physmem'>PhysMem</a> was selected for an <span class="oral">oral presentation</span> at the <a href='https://research.nvidia.com/labs/amri/projects/IPA/2026/#accepted-papers'><i>CVPR 2026 Workshop on Interactive Physical AI (IPA)</i></a>. <a href='https://arxiv.org/pdf/2602.20323'>[Paper]</a> <a href='https://github.com/haoyangli16/PhysMem'>[Code]</a> <a href='https://phys-mem.github.io/'>[Project Page]</a>
+
 2026.11: Our paper <a href='/publications/recr'>ReCR: What Remains in Sight? Autoregressive Video Decoding as Representation-Guided Context Rewriting</a> is accepted to <i>NeurIPS 2026</i>. <a href='https://arxiv.org/pdf/2611.04164'>[Paper]</a> <a href='https://github.com/lixuan27/ReCR'>[Code]</a>
 
 2026.07: Our paper <a href='/publications/unipose9d'>UniPose9D: Universal Category-Agnostic Object Pose Estimation</a> is now available on <i>arXiv</i>. <a href='https://arxiv.org/pdf/2607.09985'>[Paper]</a> <a href='https://github.com/qq456cvb/UniPose9D'>[Code]</a> <a href='/projects/unipose9d'>[Project Page]</a> <a href='https://huggingface.co/spaces/qq456cvb/UniPose9D'>[Demo]</a>

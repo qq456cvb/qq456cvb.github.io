@@ -7,6 +7,12 @@
 "CVPR OpenSUN3D Workshop":
   name: "CVPR Workshop on Open-World 3D Scene Understanding (OpenSUN3D)"
   type: conference
+"CVPR 2026 IPA Workshop":
+  name: "CVPR Workshop on Interactive Physical AI (IPA)"
+  type: conference
+"3DV":
+  name: "International Conference on 3D Vision (3DV)"
+  type: conference
 "ICCV":
   name: "IEEE/CVF International Conference on Computer Vision (ICCV)"
   type: conference
