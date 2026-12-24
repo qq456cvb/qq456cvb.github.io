@@ -7,13 +7,13 @@ permalink: /projects/unipose9d
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UniPose9D: Universal Category-Agnostic Object Pose Estimation</title>
-  <meta name="description" content="UniPose9D estimates an object's rotation, translation and metric size from one masked RGB-D image, or one RGB image with predicted depth. It needs no category label, CAD model, shape prior or reference views. One model, trained on a mixture of public datasets, is competitive on standard benchmarks and transfers to unseen objects, unseen categories and in-the-wild images.">
-  <meta name="keywords" content="UniPose9D, 9D object pose estimation, category-agnostic, NOCS, point pairs, flow matching, Kabsch-Umeyama, RANSAC, DINOv2, PACE, Omni6DPose, REAL275, HouseCat6D, YCB-Video, HOPE">
+  <title>UniPose9D: Universal Category-Agnostic Object Pose Estimation (ICLR 2027)</title>
+  <meta name="description" content="UniPose9D estimates an object's rotation, translation and metric size from one masked RGB-D image, or one RGB image with predicted depth. It needs no category label, CAD model, shape prior or reference views. One model, trained on a mixture of public datasets, is competitive on standard benchmarks and transfers to unseen objects, unseen categories and in-the-wild images. ICLR 2027.">
+  <meta name="keywords" content="UniPose9D, 9D object pose estimation, category-agnostic, NOCS, point pairs, flow matching, Kabsch-Umeyama, RANSAC, DINOv2, PACE, Omni6DPose, REAL275, HouseCat6D, YCB-Video, HOPE, ICLR 2027">
   <link rel="canonical" href="https://qq456cvb.github.io/projects/unipose9d">
   <meta property="og:type" content="website">
   <meta property="og:title" content="UniPose9D: Universal Category-Agnostic Object Pose Estimation">
-  <meta property="og:description" content="Rotation, translation and metric size of any object from one masked image: no category label, CAD model, shape prior or reference views.">
+  <meta property="og:description" content="Rotation, translation and metric size of any object from one masked image: no category label, CAD model, shape prior or reference views. ICLR 2027.">
   <meta property="og:url" content="https://qq456cvb.github.io/projects/unipose9d">
   <meta property="og:image" content="https://qq456cvb.github.io/projects/unipose9d/static/media/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -31,7 +31,8 @@ permalink: /projects/unipose9d
         "@id": "https://qq456cvb.github.io/projects/unipose9d#article",
         "headline": "UniPose9D: Universal Category-Agnostic Object Pose Estimation",
         "url": "https://qq456cvb.github.io/projects/unipose9d",
-        "datePublished": "2026-07",
+        "datePublished": "2027-04",
+        "publication": { "@type": "PublicationEvent", "name": "International Conference on Learning Representations (ICLR) 2027" },
         "sameAs": ["https://arxiv.org/abs/2607.09985", "https://qq456cvb.github.io/publications/unipose9d"],
         "author": [
           { "@type": "Person", "@id": "https://qq456cvb.github.io/#person", "name": "Yang You" },
@@ -307,7 +308,7 @@ permalink: /projects/unipose9d
 <header class="hero">
   <div class="wrap">
     <a class="site-home" href="/">Yang You</a>
-    <span class="badge">arXiv 2026</span>
+    <span class="badge">ICLR 2027</span>
     <h1>UniPose<span>9D</span></h1>
     <p class="subtitle">Universal Category-Agnostic Object Pose Estimation</p>
     <div class="authors">
@@ -613,14 +614,13 @@ python infer/app_unipose9d_pose.py   <span class="c"># interactive app</span></p
     <h2>BibTeX</h2>
     <div style="position:relative">
       <button class="copy" id="copy" type="button">Copy</button>
-<pre class="bib" id="bibtext">@misc{you2026unipose9duniversalcategoryagnosticobject,
-  title={UniPose9D: Universal Category-Agnostic Object Pose Estimation},
-  author={Yang You and Yi Du and Cole Harrison and Leonidas Guibas},
-  year={2026},
-  eprint={2607.09985},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2607.09985}
+<pre class="bib" id="bibtext">@inproceedings{you2027unipose9d,
+  title     = {UniPose9D: Universal Category-Agnostic Object Pose Estimation},
+  author    = {Yang You and Yi Du and Cole Harrison and Leonidas Guibas},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  eprint    = {2607.09985},
+  archivePrefix = {arXiv}
 }</pre>
     </div>
   </div>
